@@ -1,0 +1,54 @@
+# --- Lingkungan Python ---
+.venv/
+.venv-vela/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Rahasia dan konfigurasi lokal ---
+.env
+*.key
+
+# --- Data (JANGAN diunggah) ---
+# MIMIC-III butuh akses terkredensial dan perjanjian penggunaan data
+# melarang redistribusi. Jangan commit data mentahnya dalam bentuk apa pun.
+data/
+dataset/
+*.hea
+*.dat
+*.atr
+*.csv.gz
+*.h5
+*.keras
+*.ckpt
+
+# --- Keluaran Vela (hasil kompilasi, bisa dibuat ulang) ---
+out/
+*_vela.tflite
+
+# --- Keluaran Vivado / simulasi (untuk tahap RTL) ---
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+*.xpr
+xsim.dir/
+*.wdb
+*.pb
+webtalk*
+
+# --- Sistem operasi dan editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
